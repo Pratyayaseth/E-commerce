@@ -1,9 +1,9 @@
 const paypal = require("paypal-rest-sdk");
 
 paypal.configure({
-  mode: "",
-  client_id: "",
-  client_secret: "",
+  mode: "sandbox",
+  client_id: process.env.PAYPAL_API_KEY,
+  client_secret: process.env.PAYPAL_SECRET_KEY,
 });
 
 module.exports = paypal;
